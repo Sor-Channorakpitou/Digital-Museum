@@ -10,7 +10,7 @@ final exhibitOcEo = Exhibit(
   galleryId: galleryFunan.id,
   type: ExhibitType.site,
   title: LocalizedText(
-    en: 'Oc Eo Trading Port',
+    en: 'Oceo Trading Port',
     km: 'កំពង់ផែពាណិជ្ជកម្មអូកែអូ',
     fr: 'Port commercial d\'Oc Eo',
   ),
@@ -20,13 +20,13 @@ final exhibitOcEo = Exhibit(
     fr: 'Un port international majeur du royaume de Funan.',
   ),
   body: LocalizedText(
-    en: 'Oc Eo was a bustling port on the Gulf of Thailand connecting '
+    en: 'Oceo was a bustling port on the Gulf of Thailand connecting '
         'Funan to India, Rome, and China. Archaeologists have uncovered '
         'Roman coins, Indian seals, and Chinese bronze mirrors at the site.',
-    km: 'អូកែអូជាកំពង់ផែមមាញឹកនៅលើឈូងសមុទ្រថៃ ភ្ជាប់ហ្វូណនទៅឥណ្ឌា '
+    km: 'អូកែវជាកំពង់ផែមមាញឹកនៅលើឈូងសមុទ្រថៃ ភ្ជាប់ហ្វូណនទៅឥណ្ឌា '
         'រ៉ូម និងចិន។ អ្នកបុរាណវិទ្យាបានរកឃើញប្រាក់កាស់រ៉ូម '
         'ត្រានឹងឥណ្ឌា និងកញ្ចក់សំរឹទ្ធិចិននៅទីនោះ។',
-    fr: 'Oc Eo était un port animé sur le golfe de Thaïlande reliant '
+    fr: 'Oceo était un port animé sur le golfe de Thaïlande reliant '
         'le Funan à l\'Inde, Rome et la Chine. Des archéologues y ont '
         'découvert des pièces romaines, des sceaux indiens et des miroirs en bronze chinois.',
   ),
