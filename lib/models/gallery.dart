@@ -1,13 +1,12 @@
-class Gallery {
-    final int id;
-    final String name;
-    final String period;
-    final int order;
+import 'package:digital_museum/models/localized_text.dart';
+import 'package:uuid/uuid.dart';
 
-    const Gallery({
-        required this.id,
-        required this.name,
-        required this.period,
-        required this.order,
-    });
+const uuid = Uuid();
+
+class Gallery {
+  final String id;
+  final LocalizedText name;
+  final LocalizedText period;
+
+  Gallery({required this.name, required this.period}) : id = uuid.v4();
 }

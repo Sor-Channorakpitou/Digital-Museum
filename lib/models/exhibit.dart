@@ -1,24 +1,25 @@
 import 'package:digital_museum/models/enums.dart';
-import 'package:digital_museum/models/gallery.dart';
+import 'package:digital_museum/models/localized_text.dart';
+import 'package:uuid/uuid.dart';
 
+const uuid = Uuid();
 
 class Exhibit {
-  final int id;
-  final Gallery gallery;
-  final String title;
+  final String id;
+  final String galleryId;
+  final LocalizedText title;
   final ExhibitType type;
-  final String summary;
-  final String body;
-  final String date;
+  final LocalizedText summary;
+  final LocalizedText body;
+  final LocalizedText date;
   final bool isApproximate;
   final String image;
   final String imageCredit;
-  final String note;
   final List<String> referenceIds;
 
-  const Exhibit({
-    required this.id,
-    required this.gallery,
+  Exhibit({
+    required this.galleryId,
+    required this.title,
     required this.type,
     required this.summary,
     required this.body,
@@ -26,8 +27,6 @@ class Exhibit {
     required this.image,
     required this.imageCredit,
     required this.referenceIds,
-    required this.note,
-    required this.title,
     this.isApproximate = true,
-  });
+  }) : id = uuid.v4();
 }
