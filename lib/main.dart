@@ -1,3 +1,4 @@
+import 'package:digital_museum/data/ui_strings.dart';
 import 'package:digital_museum/screens/home_screen.dart';
 import 'package:digital_museum/services/exhibit_service.dart';
 import 'package:digital_museum/services/gallery_service.dart';
@@ -16,7 +17,6 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return AnimatedBuilder(
@@ -24,7 +24,7 @@ class MyApp extends StatelessWidget {
         builder: (context, child) {
           return MaterialApp(
             debugShowCheckedModeBanner: false,
-            title: 'Flutter Demo',
+            title: appName,
             theme: AppTheme.theme(language: appState.language),
               home: HomeScreen(
                   exhibitService: exhibitService,

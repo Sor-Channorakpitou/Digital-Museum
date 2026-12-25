@@ -5,7 +5,7 @@ import 'package:digital_museum/screens/exhibit_details_screen.dart';
 import 'package:digital_museum/services/exhibit_service.dart';
 import 'package:digital_museum/theme/app_theme.dart';
 import 'package:digital_museum/widgets/exhibit_tile.dart';
-import 'package:digital_museum/widgets/language_button.dart';
+import 'package:digital_museum/widgets/header.dart';
 import 'package:flutter/material.dart';
 
 class ExhibitByGalleryScreen extends StatelessWidget {
@@ -30,28 +30,7 @@ class ExhibitByGalleryScreen extends StatelessWidget {
           spacing: 20,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                SizedBox(
-                  child: Row(
-                    spacing: 10,
-                    children: [
-                      BackButton(),
-                      Text(
-                        uiStrings.exhibits.get(appState.language),
-                        style: Theme.of(context).textTheme.headlineLarge,
-                      ),
-                    ],
-                  ),
-                ),
-                LanguageButton(
-                  currentLanguage: appState.currentLanguage,
-                  onLanguageChanged: (language) =>
-                      appState.setLanguage(language),
-                ),
-              ],
-            ),
+            Header(headerName: uiStrings.exhibits.get(appState.language)),
 
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -67,7 +46,7 @@ class ExhibitByGalleryScreen extends StatelessWidget {
                   style: Theme.of(context).textTheme.bodyMedium,
                 ),
                 Text(
-                  '${galleryExhibits.length} exhibits - about ${galleryExhibits.length * 5} minutes',
+                  '${galleryExhibits.length} ${uiStrings.exhibits.get(appState.language)} - ${uiStrings.about.get(appState.language)} ${galleryExhibits.length * 5} ${uiStrings.minutes.get(appState.language)}',
                   style: Theme.of(context).textTheme.bodyMedium,
                 ),
               ],

@@ -3,7 +3,7 @@ import 'package:digital_museum/main.dart';
 import 'package:digital_museum/screens/exhibit_by_gallery_screen.dart';
 import 'package:digital_museum/services/gallery_service.dart';
 import 'package:digital_museum/widgets/gallery_card.dart';
-import 'package:digital_museum/widgets/language_button.dart';
+import 'package:digital_museum/widgets/header.dart';
 import 'package:flutter/material.dart';
 
 class GalleriesScreen extends StatelessWidget {
@@ -20,28 +20,11 @@ class GalleriesScreen extends StatelessWidget {
           spacing: 20,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                SizedBox(
-                  child: Row(
-                    spacing: 10,
-                    children: [
-                      BackButton(),
-                      Text(
-                        uiStrings.galleriesHeader.get(appState.language),
-                        style: Theme.of(context).textTheme.headlineLarge,
-                      ),
-                    ],
-                  ),
-                ),
+            Header(headerName: uiStrings.viewAllGalleries.get(appState.language)),
 
-                LanguageButton(
-                  currentLanguage: appState.currentLanguage,
-                  onLanguageChanged: (language) =>
-                      appState.setLanguage(language),
-                ),
-              ],
+            Text(
+              uiStrings.galleriesSubtitle.get(appState.language),
+              style: Theme.of(context).textTheme.bodyMedium,
             ),
 
             ...galleryService.galleries.map(

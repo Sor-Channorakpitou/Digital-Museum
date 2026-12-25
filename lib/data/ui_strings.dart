@@ -1,5 +1,7 @@
 import 'package:digital_museum/models/localized_text.dart';
 
+const appName = 'HistoKH';
+
 class UiStrings {
   final LocalizedText appSubtitle;
   final LocalizedText heroTitle;
@@ -26,6 +28,15 @@ class UiStrings {
   final LocalizedText angkorWaterSystems;
   final LocalizedText periodLocation;
   final LocalizedText waterSystemsPeriod;
+  final LocalizedText place;
+  final LocalizedText image;
+  final LocalizedText about;
+  final LocalizedText minutes;
+  final LocalizedText category;
+  final LocalizedText siteCategory;
+  final LocalizedText figureCategory;
+  final LocalizedText artifactCategory;
+  final LocalizedText traditionCategory;
   
   const UiStrings({
     required this.appSubtitle,
@@ -53,10 +64,72 @@ class UiStrings {
     required this.exploreAngkor,
     required this.recommended, 
     required this.waterSystemsPeriod,
+    required this.place,
+    required this.image,
+    required this.about,
+    required this.minutes,
+    required this.category,
+    required this.siteCategory,
+    required this.figureCategory,
+    required this.artifactCategory,
+    required this.traditionCategory,
   });
 }
 
 const uiStrings = UiStrings(
+  place: LocalizedText(
+    en: 'Place',
+    km: 'ទីតាំង',
+    fr: 'Lieu',
+  ),
+
+  image: LocalizedText(
+    en: 'Image',
+    km: 'រូបភាព',
+    fr: 'Image',
+  ),
+
+  about: LocalizedText(
+    en: 'about',
+    km: 'ប្រហែល',
+    fr: 'environ',
+  ),
+
+  minutes: LocalizedText(
+    en: 'minutes',
+    km: 'នាទី',
+    fr: 'minutes',
+  ),
+
+  category: LocalizedText(
+    en: 'Category',
+    km: 'ប្រភេទ',
+    fr: 'Catégorie',
+  ),
+
+  siteCategory: LocalizedText(
+    en: 'Site',
+    km: 'ទីតាំង',
+    fr: 'Site',
+  ),
+
+  figureCategory: LocalizedText(
+    en: 'Figure',
+    km: 'តួអង្គ',
+    fr: 'Personnage',
+  ),
+
+  artifactCategory: LocalizedText(
+    en: 'Artifact',
+    km: 'វត្ថុបុរាណ',
+    fr: 'Artefact',
+  ),
+
+  traditionCategory: LocalizedText(
+    en: 'Tradition',
+    km: 'ប្រពៃណី',
+    fr: 'Tradition',
+  ),
 
   // Featured badge
   featuredExhibit: LocalizedText(

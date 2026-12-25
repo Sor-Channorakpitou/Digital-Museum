@@ -5,6 +5,7 @@ import 'package:digital_museum/screens/galleries_screen.dart';
 import 'package:digital_museum/services/exhibit_service.dart';
 import 'package:digital_museum/services/gallery_service.dart';
 import 'package:digital_museum/theme/app_theme.dart';
+import 'package:digital_museum/widgets/button_next.dart';
 import 'package:digital_museum/widgets/exhibit_card.dart';
 import 'package:digital_museum/widgets/language_button.dart';
 import 'package:flutter/material.dart';
@@ -53,7 +54,7 @@ class HomeScreen extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          'Heritage Explorer',
+                          appName,
                           style: TextStyle(
                             fontSize: 16,
                             color: Colors.black,
@@ -111,7 +112,7 @@ class HomeScreen extends StatelessWidget {
 
                 Positioned(
                   top: 15,
-                  right: 15,
+                  left: 15,
                   child: Container(
                     padding: const EdgeInsets.symmetric(
                       vertical: 4,
@@ -122,46 +123,81 @@ class HomeScreen extends StatelessWidget {
                       borderRadius: BorderRadius.circular(24),
                     ),
                     child: Text(
-                      uiStrings.angkorWat.get(appState.language),
-                      style: Theme.of(context).textTheme.bodyLarge
-                          ?.copyWith(fontWeight: FontWeight.bold),
+                      uiStrings.featuredExhibit.get(appState.language),
+                      style: Theme.of(context).textTheme.bodyMedium
+                          ?.copyWith(color: Colors.black),
+                    ),
+                  ),
+                ),
+
+                Positioned(
+                  left: 15,
+                  right: 15,
+                  bottom: 15,
+                  child: Align(
+                    alignment: Alignment.centerLeft,
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(vertical: 8,horizontal: 10),
+                      decoration: BoxDecoration(
+                        color: Colors.black54,
+                        borderRadius: BorderRadius.circular(8),
+                      ),
+                      
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            uiStrings.periodLocation.get(appState.language),
+                            style: Theme.of(context).textTheme.bodySmall
+                                ?.copyWith(
+                                  color: Colors.white,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                          ),
+                          Text(
+                            uiStrings.angkorWat.get(appState.language),
+                            style: Theme.of(context).textTheme.headlineLarge
+                                ?.copyWith(color: Colors.white),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
                 ),
               ],
             ),
 
-            ElevatedButton(
-              onPressed: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => GalleriesScreen(galleryService: galleryService)),
-                );
-              },
-              child: Container(
-                padding: const EdgeInsets.symmetric(vertical: 10),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  spacing: 10,
-                  children: [
-                    Icon(Icons.arrow_forward),
-
-                    Text(
-                      uiStrings.exploreAngkor.get(appState.language),
-                      style: Theme.of(context).textTheme.bodyLarge
-                          ?.copyWith(color: AppColors.background),
-                    ),
-                  ],
-                ),
-              ),
+            ButtonNext(
+              text: uiStrings.exploreAngkor.get(appState.language),
+              routePage: GalleriesScreen(galleryService: galleryService),
             ),
 
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  uiStrings.recommended.get(appState.language),
-                  style: Theme.of(context).textTheme.headlineSmall,
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Text(
+                      uiStrings.recommended.get(appState.language),
+                      style: Theme.of(context).textTheme.headlineSmall,
+                    ),
+                    TextButton(
+                      onPressed: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => GalleriesScreen(
+                              galleryService: galleryService,
+                            ),
+                          ),
+                        );
+                      },
+                      child: Text(
+                        uiStrings.viewAll.get(appState.language),
+                      ),
+                    ),
+                  ],
                 ),
 
                 const SizedBox(height: 12),
