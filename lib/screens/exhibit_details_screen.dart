@@ -4,6 +4,7 @@ import 'package:digital_museum/models/enums.dart';
 import 'package:digital_museum/models/exhibit.dart';
 import 'package:digital_museum/screens/connection_map_screen.dart';
 import 'package:digital_museum/services/gallery_service.dart';
+import 'package:digital_museum/services/link_service.dart';
 import 'package:digital_museum/services/reference_service.dart';
 import 'package:digital_museum/theme/app_theme.dart';
 import 'package:digital_museum/widgets/button_next.dart';
@@ -13,8 +14,9 @@ import 'package:flutter/material.dart';
 
 class ExhibitDetailsScreen extends StatelessWidget {
   final Exhibit exhibit;
+  final LinkService linkService;
 
-  const ExhibitDetailsScreen({super.key, required this.exhibit});
+  const ExhibitDetailsScreen({super.key, required this.exhibit, required this.linkService});
 
   @override
   Widget build(BuildContext context) {
@@ -160,7 +162,7 @@ class ExhibitDetailsScreen extends StatelessWidget {
 
                   ButtonNext(
                     text: uiStrings.exploreConnections.get(appState.language),
-                    routePage: GraphViewScreen(),
+                    routePage: GraphViewScreen(exhibit: exhibit, linkService: linkService),
                   ),
 
                   if (references.isNotEmpty)

@@ -3,6 +3,7 @@ import 'package:digital_museum/main.dart';
 import 'package:digital_museum/models/gallery.dart';
 import 'package:digital_museum/screens/exhibit_details_screen.dart';
 import 'package:digital_museum/services/exhibit_service.dart';
+import 'package:digital_museum/services/link_service.dart';
 import 'package:digital_museum/theme/app_theme.dart';
 import 'package:digital_museum/widgets/exhibit_tile.dart';
 import 'package:digital_museum/widgets/header.dart';
@@ -10,11 +11,13 @@ import 'package:flutter/material.dart';
 
 class ExhibitByGalleryScreen extends StatelessWidget {
   final ExhibitService exhibitService;
+  final LinkService linkService;
   final Gallery gallery;
   const ExhibitByGalleryScreen({
     super.key,
     required this.exhibitService,
     required this.gallery,
+    required this.linkService,
   });
 
   @override
@@ -58,7 +61,7 @@ class ExhibitByGalleryScreen extends StatelessWidget {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => ExhibitDetailsScreen(exhibit: e),
+                      builder: (context) => ExhibitDetailsScreen(exhibit: e, linkService:linkService ),
                     ),
                   );
                 },

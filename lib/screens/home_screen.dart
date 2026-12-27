@@ -4,6 +4,7 @@ import 'package:digital_museum/screens/exhibit_details_screen.dart';
 import 'package:digital_museum/screens/galleries_screen.dart';
 import 'package:digital_museum/services/exhibit_service.dart';
 import 'package:digital_museum/services/gallery_service.dart';
+import 'package:digital_museum/services/link_service.dart';
 import 'package:digital_museum/theme/app_theme.dart';
 import 'package:digital_museum/widgets/button_next.dart';
 import 'package:digital_museum/widgets/exhibit_card.dart';
@@ -12,12 +13,14 @@ import 'package:flutter/material.dart';
 
 class HomeScreen extends StatelessWidget {
   final ExhibitService exhibitService;
+  final LinkService linkService;
   final GalleryService galleryService;
 
   const HomeScreen({
     super.key,
     required this.exhibitService,
     required this.galleryService,
+    required this.linkService,
   });
 
   @override
@@ -169,7 +172,7 @@ class HomeScreen extends StatelessWidget {
 
             ButtonNext(
               text: uiStrings.exploreAngkor.get(appState.language),
-              routePage: GalleriesScreen(galleryService: galleryService),
+              routePage: GalleriesScreen(galleryService: galleryService, linkService: linkService),
             ),
 
             Column(
@@ -189,6 +192,7 @@ class HomeScreen extends StatelessWidget {
                           MaterialPageRoute(
                             builder: (context) => GalleriesScreen(
                               galleryService: galleryService,
+                              linkService: linkService,
                             ),
                           ),
                         );
@@ -219,6 +223,7 @@ class HomeScreen extends StatelessWidget {
                               MaterialPageRoute(
                                 builder: (context) => ExhibitDetailsScreen(
                                   exhibit: exhibitService.exhibits[index],
+                                  linkService: linkService,
                                 ),
                               ),
                             );

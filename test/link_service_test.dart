@@ -12,8 +12,8 @@ void main() {
       expect(service.links, isNotEmpty);
     });
 
-    test('getByExhibit returns connected links', () {
-      final result = service.getByExhibit(exhibitAngkorWat.id);
+    test('getNeighbors returns connected links', () {
+      final result = service.getNeighbors(exhibitAngkorWat.id);
       expect(result, isNotEmpty);
     });
   });

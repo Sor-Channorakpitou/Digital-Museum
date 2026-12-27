@@ -10,25 +10,20 @@ class UiStrings {
   final LocalizedText galleriesSubtitle;
   final LocalizedText viewAllGalleries;
   final LocalizedText exhibits;
-  final LocalizedText back;
-  final LocalizedText evidence;
   final LocalizedText connections;
   final LocalizedText historicalContext;
   final LocalizedText references;
-  final LocalizedText templeCategory;
   final LocalizedText viewAll;
-  final LocalizedText seeEvidence;
   final LocalizedText exploreConnections;
-  final LocalizedText angkorWat; 
-  final LocalizedText bayonPeriod;
+  final LocalizedText links;
+  final LocalizedText neighborLevels;
+  final LocalizedText stepsFrom;
+  final LocalizedText moreConnections;
+  final LocalizedText angkorWat;
   final LocalizedText recommended;
-  final LocalizedText featuredExhibit; 
-  final LocalizedText exploreAngkor; 
-  final LocalizedText bayonAngkorThom;
-  final LocalizedText angkorWaterSystems;
+  final LocalizedText featuredExhibit;
+  final LocalizedText exploreAngkor;
   final LocalizedText periodLocation;
-  final LocalizedText waterSystemsPeriod;
-  final LocalizedText place;
   final LocalizedText image;
   final LocalizedText about;
   final LocalizedText minutes;
@@ -46,25 +41,20 @@ class UiStrings {
     required this.galleriesSubtitle,
     required this.viewAllGalleries,
     required this.exhibits,
-    required this.back,
-    required this.evidence,
     required this.connections,
     required this.historicalContext,
     required this.references,
-    required this.templeCategory,
     required this.viewAll,
-    required this.seeEvidence,
     required this.exploreConnections,
-    required this.periodLocation, 
-    required this.featuredExhibit, 
+    required this.links,
+    required this.neighborLevels,
+    required this.stepsFrom,
+    required this.moreConnections,
+    required this.periodLocation,
+    required this.featuredExhibit,
     required this.angkorWat,
-    required this.angkorWaterSystems,
-    required this.bayonAngkorThom,
-    required this.bayonPeriod,
     required this.exploreAngkor,
-    required this.recommended, 
-    required this.waterSystemsPeriod,
-    required this.place,
+    required this.recommended,
     required this.image,
     required this.about,
     required this.minutes,
@@ -77,12 +67,6 @@ class UiStrings {
 }
 
 const uiStrings = UiStrings(
-  place: LocalizedText(
-    en: 'Place',
-    km: 'ទីតាំង',
-    fr: 'Lieu',
-  ),
-
   image: LocalizedText(
     en: 'Image',
     km: 'រូបភាព',
@@ -166,34 +150,6 @@ const uiStrings = UiStrings(
     fr: 'Recommandé',
   ),
 
-  // Card 1 title
-  bayonAngkorThom: LocalizedText(
-    en: 'Bayon & Angkor Thom',
-    km: 'បាយ័ន និងអង្គរធំ',
-    fr: 'Bayon & Angkor Thom',
-  ),
-
-  // Card 1 period
-  bayonPeriod: LocalizedText(
-    en: 'Late 12th – early 13th c.',
-    km: 'ចុងសតវត្សទី១២ – ដើមសតវត្សទី១៣',
-    fr: 'Fin XIIᵉ – début XIIIᵉ s.',
-  ),
-
-  // Card 2 title
-  angkorWaterSystems: LocalizedText(
-    en: "Angkor’s water systems",
-    km: 'ប្រព័ន្ធទឹកអង្គរ',
-    fr: 'Les systèmes hydrauliques d’Angkor',
-  ),
-
-  // Card 2 period
-  waterSystemsPeriod: LocalizedText(
-    en: 'c. 11th century',
-    km: 'ប្រហែលសតវត្សទី១១',
-    fr: 'vers le XIᵉ siècle',
-  ),
-
   appSubtitle: LocalizedText(
     en: 'Discover Khmer Heritage',
     km: 'ស្វែងយល់បេតិកភណ្ឌខ្មែរ',
@@ -236,18 +192,6 @@ const uiStrings = UiStrings(
     fr: 'Expositions',
   ),
 
-  back: LocalizedText(
-    en: 'Back',
-    km: 'ត្រឡប់',
-    fr: 'Retour',
-  ),
-
-  evidence: LocalizedText(
-    en: 'Evidence',
-    km: 'ភស្តុតាង',
-    fr: 'Preuves',
-  ),
-
   connections: LocalizedText(
     en: 'Connections',
     km: 'ទំនាក់ទំនង',
@@ -266,22 +210,10 @@ const uiStrings = UiStrings(
     fr: 'Références',
   ),
 
-  templeCategory: LocalizedText(
-    en: 'Temple',
-    km: 'ប្រាសាទ',
-    fr: 'Temple',
-  ),
-
   viewAll: LocalizedText(
     en: 'View all',
     km: 'មើលទាំងអស់',
     fr: 'Voir tout',
-  ),
-
-  seeEvidence: LocalizedText(
-    en: 'See evidence',
-    km: 'មើលភស្តុតាង',
-    fr: 'Voir les preuves',
   ),
 
   exploreConnections: LocalizedText(
@@ -289,5 +221,28 @@ const uiStrings = UiStrings(
     km: 'ស្វែងរកទំនាក់ទំនង',
     fr: 'Explorer les connexions',
   ),
-  
+
+  links: LocalizedText(
+    en: 'links',
+    km: 'តំណ',
+    fr: 'liens',
+  ),
+
+  neighborLevels: LocalizedText(
+    en: 'Neighbor levels',
+    km: 'កម្រិតអ្នកជិតខាង',
+    fr: 'Niveaux voisins',
+  ),
+
+  stepsFrom: LocalizedText(
+    en: 'Steps from',
+    km: 'ជំហានពី',
+    fr: 'Étapes depuis',
+  ),
+
+  moreConnections: LocalizedText(
+    en: 'More connections',
+    km: 'ទំនាក់ទំនងបន្ថែម',
+    fr: 'Plus de connexions',
+  ),
 );

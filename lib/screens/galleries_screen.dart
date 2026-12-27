@@ -2,14 +2,16 @@ import 'package:digital_museum/data/ui_strings.dart';
 import 'package:digital_museum/main.dart';
 import 'package:digital_museum/screens/exhibit_by_gallery_screen.dart';
 import 'package:digital_museum/services/gallery_service.dart';
+import 'package:digital_museum/services/link_service.dart';
 import 'package:digital_museum/widgets/gallery_card.dart';
 import 'package:digital_museum/widgets/header.dart';
 import 'package:flutter/material.dart';
 
 class GalleriesScreen extends StatelessWidget {
   final GalleryService galleryService;
+  final LinkService linkService;
 
-  const GalleriesScreen({super.key, required this.galleryService});
+  const GalleriesScreen({super.key, required this.galleryService, required this.linkService});
 
   @override
   Widget build(BuildContext context) {
@@ -36,6 +38,7 @@ class GalleriesScreen extends StatelessWidget {
                       builder: (context) => ExhibitByGalleryScreen(
                         exhibitService: exhibitService,
                         gallery: g,
+                        linkService: linkService,
                       ),
                     ),
                   );
